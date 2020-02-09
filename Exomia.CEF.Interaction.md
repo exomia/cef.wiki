@@ -65,19 +65,7 @@ ___
 ___
 ## Methods
 
-<details><summary><code>void</code> RemoveFlag(<code>Int32</code> flag)</summary><h3>Summary:</h3><p>[vue-ui] call this function to enable input forwarding, for a specific flag, to the <a href="Exomia.CEF.Interaction.UiInputWrapper#inputhandler">Exomia.CEF.Interaction.UiInputWrapper.InputHandler</a>.</p><h3>Parameter:</h3><p><ul><li><code>flag</code> - the flag to remove</li></ul></p><h3>Remarks:</h3><p>flags:
-                    KEY_DOWN = 1,
-                    KEY_UP = 2,
-                    KEY_PRESS = 4,
-                    KEY_EVENT = 8,
-                    KEY_ALL = 15,
-                    MOUSE_DOWN = 16,
-                    MOUSE_UP = 32,
-                    MOUSE_CLICK = 64,
-                    MOUSE_MOVE = 128,
-                    MOUSE_WHEEL = 256,
-                    MOUSE_ALL = 496,
-                    ALL = 511</p>
+<details><summary><code>void</code> RemoveFlag(<code>Int32</code> flag)</summary><h3>Summary:</h3><p>[vue-ui] call this function to enable input forwarding, for a specific flag, to the <a href="Exomia.CEF.Interaction.UiInputWrapper#inputhandler">Exomia.CEF.Interaction.UiInputWrapper.InputHandler</a>.</p><h3>Parameter:</h3><p><ul><li><code>flag</code> - the flag to remove</li></ul></p><h3>Remarks:</h3><p>flags:KEY_DOWN = 1,KEY_UP = 2,KEY_PRESS = 4,KEY_EVENT = 8,KEY_ALL = 15,MOUSE_DOWN = 16,MOUSE_UP = 32,MOUSE_CLICK = 64,MOUSE_MOVE = 128,MOUSE_WHEEL = 256,MOUSE_ALL = 496,ALL = 511</p>
 <hr /></details>
 <details><summary><code>void</code> SetFlag(<code>Int32</code> flag)</summary><h3>Summary:</h3><p>[vue-ui] call this function to disable input forwarding, for a specific flag, to the <a href="Exomia.CEF.Interaction.UiInputWrapper#inputhandler">Exomia.CEF.Interaction.UiInputWrapper.InputHandler</a>.</p><h3>Parameter:</h3><p><ul><li><code>flag</code> - the flag to set</li></ul></p><h3>Remarks:</h3><p>flags:
                     KEY_DOWN = 1,
