@@ -8,7 +8,7 @@ public interface Exomia.CEF.Interaction.IJsUiActions
 
 ## Methods
 
-<details><summary><code>void</code> Trigger(<code>Int32</code> key, <code>Object[]</code> args)</summary><h3>Summary:</h3><p>Triggers.</p><h3>Parameter:</h3><p><ul><li><code>key</code> - The key.</li><li><code>args</code> - A variable-length parameters list containing arguments.</li></ul></p><hr /></details>
+<details><summary><code>void</code> Trigger(<code>Int32</code> key, <code>Object[]</code> args)</summary><h3>Summary:</h3><p>[vue-ui] call this function to trigger actions bound to the key value.</p><h3>Parameter:</h3><p><ul><li><code>key</code> - The key.</li><li><code>args</code> - A variable-length parameters list containing arguments.</li></ul></p><hr /></details>
 
 ___
 # <code>IUiActionHandler</code>
@@ -41,7 +41,7 @@ ___
 ## Methods
 
 <details><summary><code>void</code> Dispose()</summary><h3>Summary:</h3><p>Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged/managed resources.</p><hr /></details>
-<details><summary><code>void</code> Trigger(<code>Int32</code> key, <code>Object[]</code> args)</summary><h3>Summary:</h3><p>Triggers.</p><h3>Parameter:</h3><p><ul><li><code>key</code> - The key.</li><li><code>args</code> - A variable-length parameters list containing arguments.</li></ul></p><hr /></details>
+<details><summary><code>void</code> Trigger(<code>Int32</code> key, <code>Object[]</code> args)</summary><h3>Summary:</h3><p>[vue-ui] call this function to trigger actions bound to the key value.</p><h3>Parameter:</h3><p><ul><li><code>key</code> - The key.</li><li><code>args</code> - A variable-length parameters list containing arguments.</li></ul></p><hr /></details>
 
 ___
 # <code>UiInputWrapper</code>
@@ -65,6 +65,33 @@ ___
 ___
 ## Methods
 
-<details><summary><code>void</code> SetFocus(<code>Boolean</code> uiFocus)</summary><h3>Summary:</h3><p>[vue-ui] call this function to set the focus on an ui element and stop input forwarding.</p><h3>Parameter:</h3><p><ul><li><code>uiFocus</code> - True to focus an ui element.</li></ul></p><hr /></details>
+<details><summary><code>void</code> RemoveFlag(<code>Int32</code> flag)</summary><h3>Summary:</h3><p>[vue-ui] call this function to enable input forwarding, for a specific flag, to the <a href="Exomia.CEF.Interaction.UiInputWrapper#inputhandler">Exomia.CEF.Interaction.UiInputWrapper.InputHandler</a>.</p><h3>Parameter:</h3><p><ul><li><code>flag</code> - the flag to remove</li></ul></p><h3>Remarks:</h3><p>flags:
+                    KEY_DOWN = 1,
+                    KEY_UP = 2,
+                    KEY_PRESS = 4,
+                    KEY_EVENT = 8,
+                    KEY_ALL = 15,
+                    MOUSE_DOWN = 16,
+                    MOUSE_UP = 32,
+                    MOUSE_CLICK = 64,
+                    MOUSE_MOVE = 128,
+                    MOUSE_WHEEL = 256,
+                    MOUSE_ALL = 496,
+                    ALL = 511</p>
+<hr /></details>
+<details><summary><code>void</code> SetFlag(<code>Int32</code> flag)</summary><h3>Summary:</h3><p>[vue-ui] call this function to disable input forwarding, for a specific flag, to the <a href="Exomia.CEF.Interaction.UiInputWrapper#inputhandler">Exomia.CEF.Interaction.UiInputWrapper.InputHandler</a>.</p><h3>Parameter:</h3><p><ul><li><code>flag</code> - the flag to set</li></ul></p><h3>Remarks:</h3><p>flags:
+                    KEY_DOWN = 1,
+                    KEY_UP = 2,
+                    KEY_PRESS = 4,
+                    KEY_EVENT = 8,
+                    KEY_ALL = 15,
+                    MOUSE_DOWN = 16,
+                    MOUSE_UP = 32,
+                    MOUSE_CLICK = 64,
+                    MOUSE_MOVE = 128,
+                    MOUSE_WHEEL = 256,
+                    MOUSE_ALL = 496,
+                    ALL = 511</p>
+<hr /></details>
 
 ___
