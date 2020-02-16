@@ -9,12 +9,12 @@ public class Exomia.CEF.CefWrapper
 
 ## Methods
 
-<details><summary><code>void</code> Dispose()</summary><h3>Summary:</h3><p>Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged/managed resources.</p><hr /></details>
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> Dispose()<br /></dl>
 
 ___
 ## Static Methods
 
-<details><summary><code>IDisposable</code> Create(<code>Action<Dictionary<String, String>></code> overrideCommandLineSettings = null)</summary><h3>Summary:</h3><p>Creates a new .</p><h3>Parameter:</h3><p><ul><li><code>overrideCommandLineSettings</code> - Override settings.</li></ul></p><hr /></details>
+<details><summary><code>IDisposable</code> Create(<code>Action<Dictionary<String, String>></code> commandLineSettings = null)</summary><h3>Summary:</h3><p>Creates a new .</p><h3>Parameter:</h3><p><ul><li><code>commandLineSettings</code> - (Optional) Command line settings.</li></ul></p><hr /></details>
 
 ___
 # <code>IExomiaWebBrowser</code>
