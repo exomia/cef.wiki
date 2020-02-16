@@ -11,6 +11,19 @@ public interface Exomia.CEF.Interaction.IJsUiActions
 <details><summary><code>void</code> Trigger(<code>Int32</code> key, <code>Object[]</code> args)</summary><h3>Summary:</h3><p>[vue-ui] call this function to trigger actions bound to the key value.</p><h3>Parameter:</h3><p><ul><li><code>key</code> - The key.</li><li><code>args</code> - A variable-length parameters list containing arguments.</li></ul></p><hr /></details>
 
 ___
+# <code>IJsUiStore</code>
+
+Interface for js user interface store.
+```csharp
+public interface Exomia.CEF.Interaction.IJsUiStore
+
+```
+
+## Methods
+
+<details><summary><code>IDictionary<String, Object></code> GetState()</summary><h3>Summary:</h3><p>Initial state.</p><hr /></details>
+
+___
 # <code>IUiActionHandler</code>
 
 Interface for user interface action handling.

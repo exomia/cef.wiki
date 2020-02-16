@@ -14,7 +14,7 @@ public class Exomia.CEF.CefWrapper
 ___
 ## Static Methods
 
-<details><summary><code>IDisposable</code> Create()</summary><h3>Summary:</h3><p>Creates a new .</p><hr /></details>
+<details><summary><code>IDisposable</code> Create(<code>Action<Dictionary<String, String>></code> overrideCommandLineSettings = null)</summary><h3>Summary:</h3><p>Creates a new .</p><h3>Parameter:</h3><p><ul><li><code>overrideCommandLineSettings</code> - Override settings.</li></ul></p><hr /></details>
 
 ___
 # <code>IExomiaWebBrowser</code>
@@ -38,6 +38,7 @@ ___
 <details><summary><code>void</code> CloseDevTools()</summary><h3>Summary:</h3><p>Closes development tools.</p><hr /></details>
 <details><summary><code>IUiActionHandler</code> CreateJsUiActions()</summary><h3>Summary:</h3><p>Creates js user interface actions.</p><hr /></details>
 <details><summary><code>void</code> Load(<code>String</code> url)</summary><h3>Summary:</h3><p>Loads the given document.</p><h3>Parameter:</h3><p><ul><li><code>url</code> - The URL to load.</li></ul></p><hr /></details>
+<details><summary><code>void</code> SetJsUiStore(<code>IJsUiStore</code> jsUiStore)</summary><h3>Summary:</h3><p>Sets the js user interface store.</p><h3>Parameter:</h3><p><ul><li><code>jsUiStore</code> - The js user interface store.</li></ul></p><hr /></details>
 <details><summary><code>void</code> SetUiInputHandler(<code>IInputHandler</code> inputHandler)</summary><h3>Summary:</h3><p>Set the user interface input handler.</p><h3>Parameter:</h3><p><ul><li><code>inputHandler</code> - The input handler.</li></ul></p><hr /></details>
 <details><summary><code>void</code> ShowDevTools()</summary><h3>Summary:</h3><p>Opens development tools.</p><hr /></details>
 
