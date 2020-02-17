@@ -1,6 +1,8 @@
 ##### [Exomia.CEF](Exomia.CEF)
 
+- [<code>CefSettingsWrapper</code>](Exomia.CEF#cefsettingswrapper)
 - [<code>CefWrapper</code>](Exomia.CEF#cefwrapper)
+- [<code>ExomiaWebBrowser</code>](Exomia.CEF#exomiawebbrowser)
 - [<code>IExomiaWebBrowser</code>](Exomia.CEF#iexomiawebbrowser)
 
 ##### [Exomia.CEF.Interaction](Exomia.CEF.Interaction)
