@@ -21,7 +21,7 @@ public interface Exomia.CEF.Interaction.IJsUiStore
 
 ## Methods
 
-<details><summary><code>IDictionary<String, Object></code> GetState()</summary><h3>Summary:</h3><p>Initial state.</p><hr /></details>
+<details><summary><code>IDictionary<String, Object></code> GetState(<code>String</code> moduleName)</summary><h3>Summary:</h3><p>[vue-ui] call this function to retrieve a state of the given module by name.</p><h3>Parameter:</h3><p><ul><li><code>moduleName</code> - The module name to get the state from</li></ul></p><hr /></details>
 
 ___
 # <code>IUiActionHandler</code>
