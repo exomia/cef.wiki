@@ -41,7 +41,7 @@ ___
 An exomia web browser. This class cannot be inherited.
 ```csharp
 public class Exomia.CEF.ExomiaWebBrowser
-    : ChromiumWebBrowser, IRenderWebBrowser, IWebBrowserInternal, IWebBrowser, IDisposable, IExomiaWebBrowser, IComponent, IInitializable, IInputHandler, IRawInputHandler
+    : ChromiumWebBrowser, IRenderWebBrowser, IWebBrowserInternal, IWebBrowser, IDisposable, IExomiaWebBrowser, IComponent, IInitializable, IInputHandler
 
 ```
 
@@ -52,6 +52,7 @@ public class Exomia.CEF.ExomiaWebBrowser
 ___
 ## Static Methods
 
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>void</code> <Dispose>g__DisposeDictionary|21_0(<code>IDictionary<T, Object></code> dictionary)<br /></dl>
 <details><summary><code>IExomiaWebBrowser</code> Create(<code>String</code> name, <code>String</code> baseUrl = about:blank, <code>Boolean</code> debug = False)</summary><h3>Summary:</h3><p>Creates an new instance of .</p><h3>Parameter:</h3><p><ul><li><code>name</code> - The name.</li><li><code>baseUrl</code> - (Optional) URL of the base.</li><li><code>debug</code> - (Optional) True to debug.</li></ul></p><hr /></details>
 
 ___
@@ -75,6 +76,5 @@ ___
 <details><summary><code>T</code> AddUiCallback(<code>String</code> name, <code>T</code> item)</summary><h3>Summary:</h3><p>Adds a user interface callback item.</p><h3>Parameter:</h3><p><ul><li><code>name</code> - The name.</li><li><code>item</code> - The item.</li></ul></p><hr /></details>
 <details><summary><code>IUiActionHandler</code> CreateJsUiActions()</summary><h3>Summary:</h3><p>Creates js user interface actions.</p><hr /></details>
 <details><summary><code>void</code> SetJsUiStore(<code>IJsUiStore</code> jsUiStore)</summary><h3>Summary:</h3><p>Sets the js user interface store.</p><h3>Parameter:</h3><p><ul><li><code>jsUiStore</code> - The js user interface store.</li></ul></p><hr /></details>
-<details><summary><code>void</code> SetUiInputHandler(<code>IInputHandler</code> inputHandler)</summary><h3>Summary:</h3><p>Set the user interface input handler.</p><h3>Parameter:</h3><p><ul><li><code>inputHandler</code> - The input handler.</li></ul></p><hr /></details>
 
 ___
